@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake & Synth",
+  "description": "A dark neon React web app combining a retro Snake Game with an AI-generated Music Player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
